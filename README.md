@@ -1,4 +1,6 @@
 # Awesome Personality Tests [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![INTJ](https://personality.fyi/badge/intj.svg)](https://personality.fyi/type/intj) [![ENFP](https://personality.fyi/badge/enfp.svg)](https://personality.fyi/type/enfp) [![INFJ](https://personality.fyi/badge/infj.svg)](https://personality.fyi/type/infj) [![ESTP](https://personality.fyi/badge/estp.svg)](https://personality.fyi/type/estp) *— [Add your type to your profile](#mbti-badges)*
+
 
 > A curated list of personality tests, frameworks, and tools — from MBTI to the Big Five, plus open-source items, build tools, and the honest critical reading list.
 
@@ -15,6 +17,7 @@ Maintained for people who want a clear map of the personality-testing landscape,
 - [Compatibility & relationships](#compatibility--relationships)
 - [Research & academic resources](#research--academic-resources)
 - [Build tools](#build-tools)
+- [MBTI Badges](#mbti-badges)
 - [Critical reading](#critical-reading)
 - [Contributing](#contributing)
 
@@ -91,6 +94,39 @@ Maintained for people who want a clear map of the personality-testing landscape,
 - [personality-insights (IBM Watson legacy)](https://www.ibm.com/cloud/watson-personality-insights) - Defunct but referenced; inference from text.
 - [Truity API](https://www.truity.com/api) - Commercial API for embedding Truity assessments.
 - [TraitLab](https://www.traitlab.com) - Big Five assessment API for embedded products.
+
+## MBTI Badges
+
+Add your type to your GitHub README, profile page, dev.to bio, or anywhere else that renders Markdown / SVG.
+
+All 16 types available. Badges are static SVGs (~500 bytes each), edge-cached, CORS-open, free forever.
+
+**Markdown** (most platforms):
+
+```markdown
+[![INTJ](https://personality.fyi/badge/intj.svg)](https://personality.fyi/type/intj)
+```
+
+**HTML** (for sites that don't render Markdown):
+
+```html
+<a href="https://personality.fyi/type/intj"><img src="https://personality.fyi/badge/intj.svg" alt="INTJ"></a>
+```
+
+**Live previews — click any badge to copy the markdown:**
+
+| Type | Badge | Type | Badge |
+|---|---|---|---|
+| INTJ | [![INTJ](https://personality.fyi/badge/intj.svg)](https://personality.fyi/type/intj) | INTP | [![INTP](https://personality.fyi/badge/intp.svg)](https://personality.fyi/type/intp) |
+| ENTJ | [![ENTJ](https://personality.fyi/badge/entj.svg)](https://personality.fyi/type/entj) | ENTP | [![ENTP](https://personality.fyi/badge/entp.svg)](https://personality.fyi/type/entp) |
+| INFJ | [![INFJ](https://personality.fyi/badge/infj.svg)](https://personality.fyi/type/infj) | INFP | [![INFP](https://personality.fyi/badge/infp.svg)](https://personality.fyi/type/infp) |
+| ENFJ | [![ENFJ](https://personality.fyi/badge/enfj.svg)](https://personality.fyi/type/enfj) | ENFP | [![ENFP](https://personality.fyi/badge/enfp.svg)](https://personality.fyi/type/enfp) |
+| ISTJ | [![ISTJ](https://personality.fyi/badge/istj.svg)](https://personality.fyi/type/istj) | ISFJ | [![ISFJ](https://personality.fyi/badge/isfj.svg)](https://personality.fyi/type/isfj) |
+| ESTJ | [![ESTJ](https://personality.fyi/badge/estj.svg)](https://personality.fyi/type/estj) | ESFJ | [![ESFJ](https://personality.fyi/badge/esfj.svg)](https://personality.fyi/type/esfj) |
+| ISTP | [![ISTP](https://personality.fyi/badge/istp.svg)](https://personality.fyi/type/istp) | ISFP | [![ISFP](https://personality.fyi/badge/isfp.svg)](https://personality.fyi/type/isfp) |
+| ESTP | [![ESTP](https://personality.fyi/badge/estp.svg)](https://personality.fyi/type/estp) | ESFP | [![ESFP](https://personality.fyi/badge/esfp.svg)](https://personality.fyi/type/esfp) |
+
+Don't know your type? [Take the free 60-second test](https://personality.fyi).
 
 ## Critical reading
 
