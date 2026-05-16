@@ -85,6 +85,7 @@ Maintained for people who want a clear map of the personality-testing landscape,
 
 ## Build tools
 
+- [Personality.fyi API](https://personality.fyi/api) - Free, no-auth JSON API for the 16 MBTI types and the OEJTS test (32-item bank + scoring endpoint). No LLM calls, CORS open.
 - [openpsychometrics-data](https://openpsychometrics.org/_rawdata/) - Public raw datasets from Open Psychometrics tests for ML / research projects.
 - [ipip-r](https://cran.r-project.org/web/packages/IPIP/) - R package for IPIP-NEO scoring.
 - [personality-insights (IBM Watson legacy)](https://www.ibm.com/cloud/watson-personality-insights) - Defunct but referenced; inference from text.
