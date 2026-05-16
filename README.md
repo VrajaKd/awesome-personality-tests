@@ -107,6 +107,12 @@ All 16 types available. Badges are static SVGs (~500 bytes each), edge-cached, C
 [![INTJ](https://personality.fyi/badge/intj.svg)](https://personality.fyi/type/intj)
 ```
 
+**Via shields.io** (renders with shields.io's CDN, your style):
+
+```markdown
+![MBTI](https://img.shields.io/endpoint?url=https://personality.fyi/api/v1/badge/intj)
+```
+
 **HTML** (for sites that don't render Markdown):
 
 ```html
