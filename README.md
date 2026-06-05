@@ -88,6 +88,7 @@ Maintained for people who want a clear map of the personality-testing landscape,
 
 ## Build tools
 
+- [personality-fyi-mcp](https://github.com/bradleykam/personality-fyi-mcp) - MCP server for Claude Desktop, Claude Code, and ChatGPT Apps SDK. Exposes the personality.fyi API as agent tools (look up types, administer the OEJTS test, score answers).
 - [Personality.fyi API](https://personality.fyi/api) - Free, no-auth JSON API for the 16 MBTI types and the OEJTS test (32-item bank + scoring endpoint). No LLM calls, CORS open.
 - [openpsychometrics-data](https://openpsychometrics.org/_rawdata/) - Public raw datasets from Open Psychometrics tests for ML / research projects.
 - [ipip-r](https://cran.r-project.org/web/packages/IPIP/) - R package for IPIP-NEO scoring.
